@@ -4,7 +4,7 @@ title: Sage Garden — Privacy Policy
 
 # Privacy Policy for Sage Garden
 
-**Last updated: 24 November 2026**
+**Last updated: 5 December 2026**
 
 Sage Garden ("the app") is a personal garden-tracking app developed by Spoko Labs. This page explains what data the app collects, why, where it's stored, and who it's shared with.
 
@@ -34,6 +34,7 @@ Sage Garden ("the app") is a personal garden-tracking app developed by Spoko Lab
 - **Pl@ntNet** — a plant photo, when you identify a plant. See [Pl@ntNet's privacy policy](https://identify.plantnet.org/data-privacy).
 - **Google Maps / Places** — address search text and map coordinates, for maps and address lookup.
 - **GBIF** (the Global Biodiversity Information Facility) — a plant name you type, to suggest its scientific name. Nothing identifying you is sent. See [gbif.org](https://www.gbif.org).
+- **Wikipedia, Wikidata and Wikimedia Commons** (the Wikimedia Foundation) — a plant name you type on a plant list, when GBIF doesn't know it, to find the species it means; and a plant's name when you tap "Find online" for a photo. Nothing identifying you is sent. A photo you pick is shown from Wikimedia Commons with its author and licence. See [Wikimedia's privacy policy](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy).
 - **Open-Meteo** — your garden's coordinates, for weather, frost and heat forecasts. See [Open-Meteo's terms](https://open-meteo.com/en/terms).
 - **Dropbox** — only if you connect it: the photos you choose to store there, under your own Dropbox account.
 - **Tuya / Rachio** — only if you connect one: your device talks directly to that vendor's cloud, to read watering history.
